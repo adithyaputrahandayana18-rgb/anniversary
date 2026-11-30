@@ -52,10 +52,10 @@
       <h1>Choose the Surprise</h1>
       <p class="subtitle">Pilih salah satu hadiah kecil di bawah ini.</p>
       <div class="choice-grid">
-        <button class="choice" data-go="memories"><span>📸</span>Our Memories</button>
-        <button class="choice" data-go="music"><span>🎵</span>Our Song</button>
-        <button class="choice" data-go="video"><span>🎬</span>Little Video</button>
-        <button class="choice" data-go="wish"><span>🎁</span>My Wish</button>
+        <button class="choice" data-go="memories"><span><img src="assets/icon-camera.png" alt=""></span>Our Memories</button>
+        <button class="choice" data-go="music"><span><img src="assets/icon-music.png" alt=""></span>Our Song</button>
+        <button class="choice" data-go="video"><span><img src="assets/icon-video.png" alt=""></span>Little Video</button>
+        <button class="choice" data-go="wish"><span><img src="assets/icon-gift.png" alt=""></span>My Wish</button>
       </div>
     </section>
 
@@ -85,15 +85,17 @@
     <section class="screen" id="music">
       <p class="eyebrow">A SONG THAT REMINDS ME OF YOU</p><h1>Our Song</h1>
       <div class="media-card">
-        <div class="record">♫</div>
-        <p><strong>Honeybee</strong><br>Olivia Rodrigo</p>
-        <iframe
-          class="song-player"
-          src="https://embed.music.apple.com/us/song/honeybee/1889992116"
-          title="Honeybee - Olivia Rodrigo"
-          allow="autoplay *; encrypted-media *;"
-          loading="lazy">
-        </iframe>
+        <button class="record" id="recordPlay" type="button" aria-label="Putar lagu Kita Lewati Berdua"></button>
+        <p><strong>Kita Lewati Berdua</strong><br>Overnight</p>
+        <audio id="songAudio" preload="metadata">
+          <source src="assets/kita-lewati-berdua-over-night.mp3" type="audio/mpeg">
+          Browser kamu tidak mendukung pemutar audio.
+        </audio>
+        <div class="song-controls" aria-label="Kontrol pemutar lagu">
+          <button class="play-toggle" id="playToggle" type="button" aria-label="Putar lagu"><span>▶</span></button>
+          <span class="song-time" id="songTime">0:00 / 0:00</span>
+          <input class="song-progress" id="songProgress" type="range" min="0" max="100" value="0" aria-label="Posisi lagu">
+        </div>
       </div>
       <button class="back" data-go="surprises">← BACK</button>
     </section>
@@ -120,6 +122,13 @@
     </section>
   </main>
   <footer>MADE WITH LOVE ♥</footer>
+  <div class="letter-transition" id="letterTransition" aria-hidden="true">
+    <div class="transition-envelope">
+      <div class="transition-photo"><img src="assets/anniversary-full.jpg" alt="Happy Anniversary"></div>
+      <div class="transition-flap"></div>
+      <div class="transition-seal">A</div>
+    </div>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
