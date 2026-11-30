@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#390609">
+  <title>Our Little Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="screen intro active" id="intro">
+      <div class="stars"></div>
+      <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+      <h1>Press the Envelope</h1>
+      <button class="envelope" id="openEnvelope" aria-label="Buka amplop">
+        <span class="flap"></span><span class="seal">♥</span>
+      </button>
+      <p class="hint">tap the envelope</p>
+    </section>
+
+    <section class="screen" id="welcome">
+      <p class="eyebrow">OUR SPECIAL DAY</p>
+      <h1>Happy Anniversary</h1>
+      <p class="subtitle">A little collection of our favorite moments.</p>
+      <div class="photo-grid" id="welcomePhotos">
+        <img src="assets/foto1.jpg" alt="Kenangan 1">
+        <img src="assets/foto2.jpg" alt="Kenangan 2">
+        <img src="assets/foto3.jpg" alt="Kenangan 3">
+        <img src="assets/foto4.jpg" alt="Kenangan 4">
+      </div>
+      <button class="primary" data-go="letter">Tap for surprise ♥</button>
+    </section>
+
+    <section class="screen" id="letter">
+      <p class="eyebrow">A LETTER FOR YOU</p>
+      <h1>Dear, My Favorite Person</h1>
+      <article class="letter-paper">
+        <p>Hai, sayangku. ❤️</p>
+        <p>Terima kasih sudah menjadi bagian dari cerita hidupku. Terima kasih untuk setiap tawa, cerita, perhatian, dan kenangan yang sudah kita buat bersama.</p>
+        <p>Aku mungkin tidak selalu sempurna, tetapi aku ingin terus belajar menjadi seseorang yang lebih baik untuk kita. Semoga kita selalu punya alasan untuk saling memilih, saling memahami, dan tumbuh bersama.</p>
+        <p>Happy anniversary. I love you, always.</p>
+        <p class="signature">With love,<br><span>Adithya</span></p>
+      </article>
+      <button class="primary" data-go="surprises">Choose the Surprise ✨</button>
+    </section>
+
+    <section class="screen" id="surprises">
+      <p class="eyebrow">ONE MORE THING</p>
+      <h1>Choose the Surprise</h1>
+      <p class="subtitle">Pilih salah satu hadiah kecil di bawah ini.</p>
+      <div class="choice-grid">
+        <button class="choice" data-go="memories"><span>📸</span>Our Memories</button>
+        <button class="choice" data-go="music"><span>🎵</span>Our Song</button>
+        <button class="choice" data-go="video"><span>🎬</span>Little Video</button>
+        <button class="choice" data-go="wish"><span>🎁</span>My Wish</button>
+      </div>
+    </section>
+
+    <section class="screen" id="memories">
+      <p class="eyebrow">THE DAYS I KEEP</p><h1>Our Memories</h1>
+      <div class="gallery">
+        <img src="assets/foto1.jpg" alt="Foto kenangan 1">
+        <img src="assets/foto2.jpg" alt="Foto kenangan 2">
+        <img src="assets/foto3.jpg" alt="Foto kenangan 3">
+        <img src="assets/foto4.jpg" alt="Foto kenangan 4">
+        <img src="assets/foto5.jpg" alt="Foto kenangan 5">
+        <img src="assets/foto6.jpg" alt="Foto kenangan 6">
+        <img src="assets/foto7.jpg" alt="Foto kenangan 7">
+        <img src="assets/foto8.jpg" alt="Foto kenangan 8">
+        <img src="assets/foto9.jpg" alt="Foto kenangan 9">
+        <img src="assets/foto10.jpg" alt="Foto kenangan 10">
+        <img src="assets/foto11.jpg" alt="Foto kenangan 11">
+        <img src="assets/foto12.jpg" alt="Foto kenangan 12">
+        <img src="assets/foto13.jpg" alt="Foto kenangan 13">
+        <img src="assets/foto14.jpg" alt="Foto kenangan 14">
+        <img src="assets/foto15.jpg" alt="Foto kenangan 15">
+        <img src="assets/foto16.jpg" alt="Foto kenangan 16">
+      </div>
+      <button class="back" data-go="surprises">← BACK</button>
+    </section>
+
+    <section class="screen" id="music">
+      <p class="eyebrow">A SONG THAT REMINDS ME OF YOU</p><h1>Our Song</h1>
+      <div class="media-card">
+        <div class="record">♫</div>
+        <p><strong>Honeybee</strong><br>Olivia Rodrigo</p>
+        <iframe
+          class="song-player"
+          src="https://embed.music.apple.com/us/song/honeybee/1889992116"
+          title="Honeybee - Olivia Rodrigo"
+          allow="autoplay *; encrypted-media *;"
+          loading="lazy">
+        </iframe>
+      </div>
+      <button class="back" data-go="surprises">← BACK</button>
+    </section>
+
+    <section class="screen" id="video">
+      <p class="eyebrow">A LITTLE VIDEO FOR YOU</p><h1>Our Little Movie</h1>
+      <div class="video-frame">
+        <video controls playsinline poster="assets/foto1.jpg">
+          <source src="assets/video-kenangan.mp4" type="video/mp4">
+          Browser kamu tidak mendukung video.
+        </video>
+      </div>
+      <button class="back" data-go="surprises">← BACK</button>
+    </section>
+
+    <section class="screen" id="wish">
+      <p class="eyebrow">A WISH FOR US</p><h1>To More Chapters</h1>
+      <div class="letter-paper wish-paper">
+        <p>Semoga setelah hari ini, masih ada banyak cerita indah yang bisa kita tulis bersama.</p>
+        <p>Semoga kita selalu diberi kesempatan untuk merayakan hal-hal kecil, melewati hari sulit bersama, dan menciptakan lebih banyak kenangan.</p>
+        <p class="signature">Here's to us. ❤️</p>
+      </div>
+      <button class="back" data-go="surprises">← BACK</button>
+    </section>
+  </main>
+  <footer>MADE WITH LOVE ♥</footer>
+  <script src="script.js"></script>
+</body>
+</html>
