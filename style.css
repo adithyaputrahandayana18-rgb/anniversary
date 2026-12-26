@@ -25,9 +25,13 @@ h1{font:clamp(2.5rem,8vw,4.6rem) 'Great Vibes',cursive;color:#f7d8c0;margin:8px 
 .choice{background:#fff0e4;color:#5b1118;border:1px solid #e7c18a;border-radius:12px;padding:22px 12px;font:500 .9rem Poppins;cursor:pointer;transition:.2s;box-shadow:0 8px 20px #17010355}
 .choice span{display:block;height:48px;margin-bottom:8px}
 .choice span img{width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 3px 5px #17010320)}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:30px auto;max-width:650px}
-.gallery img{height:190px}.gallery img:nth-child(3n+2){transform:rotate(3deg)}.gallery img:nth-child(3n){transform:rotate(-3deg)}
-.gallery img:nth-child(12){object-position:center 18%}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:30px auto;max-width:690px}
+.memory-frame{margin:0;padding:9px 9px 0;background:linear-gradient(145deg,#fff8ed,#ead6c1);border:1px solid #d6b788;box-shadow:0 10px 24px #17010388;transform:rotate(-2deg);transition:transform .25s ease,box-shadow .25s ease}
+.memory-frame:nth-child(even){transform:rotate(2deg)}
+.memory-frame:hover{transform:translateY(-5px) rotate(0);box-shadow:0 16px 30px #170103aa}
+.memory-frame img{display:block;width:100%;height:190px;object-fit:cover;border:1px solid #d8c6b3}
+.memory-frame img.focus-top{object-position:center top}
+.memory-frame figcaption{padding:9px 2px 8px;color:#75212a;font:1.15rem 'Great Vibes',cursive}
 .media-card{background:#fff0e4;color:#5b1118;max-width:430px;margin:30px auto;padding:30px;border-radius:14px}
 .record{width:180px;height:180px;border:0;border-radius:50%;margin:auto;padding:0;cursor:pointer;background:url("assets/our-song-cover.png") center/cover no-repeat,#222;box-shadow:0 12px 28px #17010399,inset 0 0 0 5px #222;outline:1px solid #f6e6d8;outline-offset:-18px}
 .record.is-playing{animation:spin 8s linear infinite}
@@ -56,4 +60,4 @@ footer{text-align:center;padding:12px;color:#d8a98e;font-size:.62rem;letter-spac
 .letter-transition.photo-leave .transition-photo{opacity:0;transition:opacity .55s ease}
 .transition-seal{position:absolute;z-index:5;left:calc(50% - 23px);top:86px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#8e1720;color:#f9d9b5;font:600 14px Poppins,sans-serif;box-shadow:0 4px 12px #4d090d66;transition:transform .55s .35s cubic-bezier(.16,1,.3,1),opacity .45s .45s ease}
 .letter-transition.active .transition-seal{transform:scale(.1) rotate(20deg);opacity:0}
-@media(max-width:560px){main{padding:24px 14px}.photo-grid{grid-template-columns:repeat(2,1fr)}.photo-grid img{height:145px}.gallery{grid-template-columns:repeat(2,1fr);gap:14px}.gallery img{height:155px}.letter-paper{padding:22px 19px;font-size:.86rem}.choice{padding:18px 8px}.choice-grid{gap:10px}}
+@media(max-width:560px){main{padding:24px 14px}.photo-grid{grid-template-columns:repeat(2,1fr)}.photo-grid img{height:145px}.gallery{grid-template-columns:repeat(2,1fr);gap:16px}.memory-frame{padding:7px 7px 0}.memory-frame img{height:155px}.letter-paper{padding:22px 19px;font-size:.86rem}.choice{padding:18px 8px}.choice-grid{gap:10px}}
